@@ -23,8 +23,7 @@ const login = async (req, res) => {
 
         req.session.user = {
             id: checkUser._id,
-            username: checkUser.username,
-            role: checkUser.role
+            username: checkUser.username
         };
 
         return res.json({ message: "User logged in successfully" });
